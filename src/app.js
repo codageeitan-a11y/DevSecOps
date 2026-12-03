@@ -4,11 +4,11 @@ const app = express();
 const VERSION = process.env.APP_VERSION || 'dev';
 
 app.get('/', (req, res) => {
-  res.json({ message: 'Bonjour depuis Azure !', version: VERSION });
+  res.json({ message: 'Bonjour, nouvelle version DevSecOps V2 !', version: VERSION });
 });
 
 app.get('/health', (req, res) => {
-  res.json({ status: 'ok' });
+  res.json({ status: 'OK' });
 });
 
 module.exports = app;
