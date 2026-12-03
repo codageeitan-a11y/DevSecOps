@@ -4,7 +4,7 @@ const app = express();
 const VERSION = process.env.APP_VERSION || 'dev';
 
 app.get('/', (req, res) => {
-  res.json({ message: 'Bonjour, nouvelle version DevSecOps V2 !', version: VERSION });
+  res.json({ message: 'BUG : simulation d’une mauvaise version', version: VERSION });
 });
 
 app.get('/health', (req, res) => {
